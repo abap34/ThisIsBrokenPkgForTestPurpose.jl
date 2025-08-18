@@ -1,5 +1,5 @@
 module ThisIsBrokenPkgForTestPurpose
 
-# Write your package code here.
+HELLO_IAM_BROKEN_PKG_THIS_IS_A_UNDEFINED_VARIABLE
 
 end
